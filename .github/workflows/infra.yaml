@@ -23,7 +23,7 @@ jobs:
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
         with:
-          terraform_version: 1.13.2   # ya jo version tum use karna chaho
+          terraform_version: 1.10.5   # ya jo version tum use karna chaho
 
       # Step 3: Azure Login (OIDC)
       - name: Azure Login (OIDC)
